@@ -1,0 +1,20 @@
+{
+    "contact":
+    [
+    {
+        "id": "1",
+        "name": "Aditya Kumar",
+        "email": "aditya@gmail.com",
+        "userid": "1"   
+    }
+    ],
+    "users":
+    [
+    {
+        "id": "1",
+        "name": "aditya",
+        "email": "user@gmail.com",
+        "password": "aditya123"  
+    }
+    ]
+}
